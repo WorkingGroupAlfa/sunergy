@@ -62,27 +62,6 @@
     "badges": []
   },
   {
-    "slug": "акумуляторна-батарея-deye-se-f16-max-lifepo4-16-квт-год-ip65",
-    "title": "Акумуляторна батарея DEYE SE-F16 Max, LiFePO4, 16 кВт·год, IP65",
-    "category": "Низьковольтні акумулятори",
-    "brand": "Deye",
-    "availability": "available",
-    "price": 105751,
-    "oldPrice": 110000,
-    "rating": 4.8,
-    "reviews": 11,
-    "image": "https://res.cloudinary.com/duzkk9qks/image/upload/v1791559041/sunergy-admin/s9u3efpzzrwlvsnxtzgi.webp",
-    "images": [
-      "https://res.cloudinary.com/duzkk9qks/image/upload/v1791559041/sunergy-admin/s9u3efpzzrwlvsnxtzgi.webp",
-      "/uploads/admin/20261009151725-6iqtto-deye-se-f16-max-front.webp",
-      "/uploads/admin/20261009151730-6xpyy8-deye-se-f16-max-side.webp"
-    ],
-    "shortDescription": "Deye SE-F16 Max — низьковольтний LiFePO4 модуль накопичення енергії на комірках 314 А·год. За офіційною брошурою Deye EU: номінальна і корисна енергія 16 кВт·год, напруга 51.2 В (робоча 44.8–57.6 В), максимальна віддача 11.8 кВт, захист IP65, вага 118 кг, розміри без підвісної планки та клем 464×914×244.5 мм.",
-    "description": "",
-    "specs": [],
-    "badges": []
-  },
-  {
     "slug": "deye-se-f16-с-deye-lifepo4-51-2v-314ah-16-0-kwh",
     "title": "Акумуляторна батарея SE-F16-С Deye (LiFePO4 51,2V 314Ah 16.0 kWh)",
     "category": "Низьковольтні акумулятори",
@@ -1714,6 +1693,27 @@
     ],
     "shortDescription": "Panda акумулятор це надійне рішення для резервного живлення приватних будинків, квартир, офісів, комерційних об'єктів та сонячних електростанцій, яке забезпечує стабільну роботу електроприладів навіть під час тривалих відключень електроенергії.",
     "description": "Основні характеристики\nТип акумулятора: LiFePO₄ (літій-залізо-фосфат)\nВиробник елементів: Envision (AESC)\nЄмність: 314 А·год\nНомінальна напруга: 51.2 В\nЕнергоємність: 16.07 кВт·год\nКонфігурація: 16S1P\nРобоча напруга: 43.2–58.4 В\nНапруга заряджання: 58.4 В\nМаксимальний струм заряду: 200 А\nМаксимальний струм розряду: 200 А\nРекомендований струм заряду: 50 А\nРесурс: до 8000 циклів\nBMS: Smart JK з активним балансуванням\nКомунікації: CAN / RS485 / RS232\nБездротовий зв'язок: Bluetooth, Wi-Fi\nДисплей: 4.3\" LCD\nМожливість паралельного підключення: до 15 батарей\nСтупінь захисту: IP21\nРозміри: 900 × 520 × 655 мм\nВага: 121 ±2 кг\nГарантія: 3 роки\nПереваги\nДо 8000 циклів роботи.\nВисокоякісні LiFePO₄-елементи Envision (AESC).\nІнтелектуальна BMS JK з активним балансуванням.\nВисока безпека та термін служби.\nПідтримка більшості популярних інверторів.\nBluetooth, Wi-Fi та кольоровий дисплей для моніторингу.\nМожливість масштабування системи шляхом паралельного підключення до 15 батарей.\nНе потребує обслуговування та має низький рівень саморозряджання.",
+    "specs": [],
+    "badges": []
+  },
+  {
+    "slug": "акумуляторна-батарея-deye-se-f16-max-lifepo4-16-квт-год-ip65",
+    "title": "Акумуляторна батарея DEYE SE-F16 Max, LiFePO4, 16 кВт·год, IP65",
+    "category": "Низьковольтні акумулятори",
+    "brand": "Deye",
+    "availability": "out_of_stock",
+    "price": 105751,
+    "oldPrice": 110000,
+    "rating": 4.8,
+    "reviews": 11,
+    "image": "https://res.cloudinary.com/duzkk9qks/image/upload/v1791559041/sunergy-admin/s9u3efpzzrwlvsnxtzgi.webp",
+    "images": [
+      "https://res.cloudinary.com/duzkk9qks/image/upload/v1791559041/sunergy-admin/s9u3efpzzrwlvsnxtzgi.webp",
+      "/uploads/admin/20261009151725-6iqtto-deye-se-f16-max-front.webp",
+      "/uploads/admin/20261009151730-6xpyy8-deye-se-f16-max-side.webp"
+    ],
+    "shortDescription": "Deye SE-F16 Max — низьковольтний LiFePO4 модуль накопичення енергії на комірках 314 А·год. За офіційною брошурою Deye EU: номінальна і корисна енергія 16 кВт·год, напруга 51.2 В (робоча 44.8–57.6 В), максимальна віддача 11.8 кВт, захист IP65, вага 118 кг, розміри без підвісної планки та клем 464×914×244.5 мм.",
+    "description": "",
     "specs": [],
     "badges": []
   },
